@@ -2,7 +2,7 @@
 
 <img src="assets/logo.png" alt="trade-craft logo" width="140" />
 
-# trade-craft
+# Trade-Craft
 
 **Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel**
 
@@ -37,8 +37,8 @@
 ## Installation & Lancement
 
 ```bash
-git clone https://github.com/Nalock-dot/trade-craft.git
-cd trade-craft
+git clone https://github.com/Nalock-dot/Trade-Craft.git
+cd Trade-Craft
 
 python -m venv .venv
 ```
