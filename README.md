@@ -1,4 +1,4 @@
-# ETF.DESK — Tableau de bord Actions, ETF & DCA Trade Republic
+# trade-craft — Tableau de bord Actions, ETF & DCA Trade Republic
 
 Un tableau de bord web local construit avec **Streamlit** et **Python**, habillé dans une esthétique **bureau industriel / Teenage Engineering**, pour explorer les actions d'entreprises, optimiser un portefeuille ETF et simuler un DCA sur Trade Republic.
 
@@ -15,8 +15,8 @@ Un tableau de bord web local construit avec **Streamlit** et **Python**, habill�
 ## Installation & Lancement
 
 ```bash
-git clone https://github.com/Nalock-dot/etf-portfolio-dashboard.git
-cd etf-portfolio-dashboard
+git clone https://github.com/Nalock-dot/trade-craft.git
+cd trade-craft
 
 python -m venv .venv
 # Windows PowerShell :
