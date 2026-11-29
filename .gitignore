@@ -1,0 +1,16 @@
+# Environnement virtuel Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Données personnelles locales
+journal.json
+.env
+
+# Système / éditeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

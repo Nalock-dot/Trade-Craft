@@ -1,0 +1,33 @@
+{
+  "currency": "EUR",
+  "holdings": [
+    {
+      "ticker": "CW8.PA",
+      "name": "Amundi MSCI World (PEA)",
+      "category": "Actions Monde",
+      "shares": 0.0,
+      "target_weight": 55.0
+    },
+    {
+      "ticker": "ESE.PA",
+      "name": "BNP Easy S&P 500 (PEA)",
+      "category": "Actions US",
+      "shares": 0.0,
+      "target_weight": 20.0
+    },
+    {
+      "ticker": "PAEEM.PA",
+      "name": "Amundi MSCI Emerging Markets (PEA)",
+      "category": "Actions Émergents",
+      "shares": 0.0,
+      "target_weight": 15.0
+    },
+    {
+      "ticker": "4GLD.DE",
+      "name": "Xetra-Gold (Or Physique)",
+      "category": "Matières Premières",
+      "shares": 0.0,
+      "target_weight": 10.0
+    }
+  ]
+}
