@@ -1,16 +1,38 @@
-# trade-craft — Tableau de bord Actions, ETF & DCA Trade Republic
+<div align="center">
 
-Un tableau de bord web local construit avec **Streamlit** et **Python**, habillé dans une esthétique **bureau industriel / Teenage Engineering**, pour explorer les actions d'entreprises, optimiser un portefeuille ETF et simuler un DCA sur Trade Republic.
+<img src="assets/logo.png" alt="trade-craft logo" width="140" />
 
-> **Avertissement** : Projet personnel et éducatif uniquement. Les calculs, signaux et probabilités statistiques sont basés sur des données historiques (Yahoo Finance) et ne constituent en aucun cas un conseil financier.
+# trade-craft
 
-## Fonctionnalités
+**Tableau de bord Actions, ETF & DCA Trade Republic — esthétique bureau industriel**
 
-- **Actions en direct (Signaux)** : suivi quasi temps réel (MAJ auto 60s), packs d'entreprises en 1 clic (Tech US, Géants France PEA, IA & Semi-conducteurs, Dividendes), signaux d'entrée/sortie, graphique 6 mois avec zones Achat / Objectif / Stop-Loss, simulation Monte Carlo, simulateur de mise en euros et actualités en direct avec tonalité.
-- **Mon Carnet (Gains)** : journal d'achats (mode Test ou Réel) avec suivi automatique des gains/pertes et alertes objectif / stop.
-- **DCA Trade Republic** : plan d'épargne programmé (0 € de frais), feuille d'ordres prête à recopier, détection PEA vs CTO, calculateur Saveback 1 % et projection d'intérêts composés nette d'impôts.
-- **Guide Débutant** : checklist en 5 étapes, lexique zéro jargon et pièges classiques à éviter.
-- **Vue ETF, Optimisation Markowitz & Backtest** : frontière efficiente (Max Sharpe, Min Volatilité, Risk Parity), backtest historique base 10 000 € et matrice de corrélation.
+[![Python](https://img.shields.io/badge/Python-3.12+-222222?style=flat-square&logo=python&logoColor=ffa133)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-1.67+-e47b1a?style=flat-square&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Yahoo Finance](https://img.shields.io/badge/Data-Yahoo%20Finance-6f74b8?style=flat-square)](https://finance.yahoo.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-444444?style=flat-square)](#)
+
+*Suivi quasi temps réel, signaux d'entrée/sortie, simulateur de mise en euros, journal de gains et optimisation de portefeuille ETF.*
+
+</div>
+
+---
+
+> [!NOTE]
+> **Avertissement** — Projet personnel et éducatif uniquement. Les calculs, signaux et probabilités statistiques reposent sur des données historiques (Yahoo Finance) et ne constituent en aucun cas un conseil financier.
+
+---
+
+## Ce que fait `trade-craft`
+
+| Onglet | Fonctionnalités principales |
+| :--- | :--- |
+| **Actions en direct** | Flux quasi temps réel (**MAJ auto 60s** par défaut), packs en 1 clic (*Tech US*, *Géants France PEA*, *IA & Semi-conducteurs*, *Dividendes*), verdict clair (**Acheter / Conserver / Prendre profits**), graphique 6 mois avec zones **Achat / Objectif / Stop-Loss**, simulation Monte Carlo, simulateur de mise en **€** et **actualités en direct** avec tonalité. |
+| **Mon Carnet (Gains)** | Journal d'achats (**Test** ou **Réel**) sauvegardé en local avec calcul automatique de la valeur actuelle, des gains/pertes et alertes objectif/stop toutes les 60s. |
+| **DCA Trade Republic** | Plan d'épargne programmé (**0 € de frais**), feuille d'ordres prête à recopier, détection **PEA vs CTO**, bonus **Saveback 1 %** et projection d'intérêts composés nette d'impôts. |
+| **Guide Débutant** | Checklist interactive en 5 étapes, lexique zéro jargon (*PEA/CTO, DCA, Ordre Limite, RSI, PER, Stop-Loss*) et les 5 pièges classiques à éviter. |
+| **Vue ETF, Markowitz & Backtest** | Répartition actuelle vs cible, frontière efficiente (**Max Sharpe**, **Min Volatilité**, **Risk Parity**), backtest historique base 10 000 € et matrice de corrélation. |
+
+---
 
 ## Installation & Lancement
 
@@ -19,20 +41,46 @@ git clone https://github.com/Nalock-dot/trade-craft.git
 cd trade-craft
 
 python -m venv .venv
-# Windows PowerShell :
-.\.venv\Scripts\Activate.ps1
-# macOS / Linux :
-# source .venv/bin/activate
+```
 
+Active l'environnement virtuel puis installe les dépendances :
+
+```powershell
+# Windows (PowerShell)
+.\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Sous Windows, tu peux aussi simplement double-cliquer sur `lancer.bat` après l'installation.
+```bash
+# macOS / Linux
+source .venv/bin/activate
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+> Sous Windows, tu peux aussi simplement double-cliquer sur `lancer.bat` après l'installation.
+
+---
+
+## Architecture du projet
+
+```text
+trade-craft/
+├── app.py                   # Interface Streamlit & design bureau industriel
+├── portfolio_engine.py      # Moteur ETF, Markowitz, DCA Trade Republic & carnet
+├── stock_probability.py     # Signaux actions, Monte Carlo, niveaux & actualités
+├── portfolio.json           # Configuration du portefeuille ETF (parts & cibles)
+├── .streamlit/config.toml   # Thème personnalisé (couleurs, polices, bordures)
+├── requirements.txt         # Dépendances Python
+└── lancer.bat               # Raccourci de lancement Windows
+```
+
+---
 
 ## Stack technique
 
-- **Interface** : Streamlit + thème personnalisé (`.streamlit/config.toml`)
+- **Interface** : `streamlit` + thème personnalisé (`IBM Plex Mono` & `Inter Tight`)
 - **Données de marché & news** : `yfinance`
 - **Calculs & optimisation** : `pandas`, `numpy`, `scipy`
 - **Graphiques interactifs** : `plotly`
